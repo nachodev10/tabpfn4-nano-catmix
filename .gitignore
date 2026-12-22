@@ -1,0 +1,7 @@
+data/
+ckpt/
+*.pt
+!weights/*.pt
+__pycache__/
+FORM.md
+video/

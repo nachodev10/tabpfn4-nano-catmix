@@ -1,0 +1,11 @@
+numpy
+torch
+h5py
+schedulefree
+scikit-learn
+pandas
+lightgbm
+matplotlib
+tabulate
+openml
+tabpfn-client==0.11.2
